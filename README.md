@@ -1,4 +1,4 @@
-# Telecom Customer Churn Prediction
+# Telecom Customer Churn Prediction using XGB and SHAP
 
 This project builds a **machine learning pipeline** to predict customer churn in telecom using **XGBoost, SHAP, SMOTE, and PeerChurn**.  
 It balances **accuracy, fairness, and interpretability**, while giving **actionable insights** for retention strategies.
@@ -61,6 +61,6 @@ It balances **accuracy, fairness, and interpretability**, while giving **actiona
 **Sai Suraj Durgumahanti** – Project  
 
 ## License & Usage
-This project was developed as part of an MSc Dissertation and is intended **for academic purposes only**.  
+This project was developed and is intended **for academic purposes only**.  
 You may view, reference, or adapt the code **with proper citation**, but commercial use is not permitted.  
 
